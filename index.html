@@ -1,877 +1,208 @@
 <!DOCTYPE html>
 <html lang="he" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>מדריך חיסון HPV - כל מה שצריך לדעת</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica', 'Arial', sans-serif;
-            line-height: 1.6;
-            background-color: #ffffff;
-            color: #37352f;
-            padding: 20px;
-            max-width: 900px;
-            margin: 0 auto;
-        }
-        
-        .page-header {
-            text-align: center;
-            margin-bottom: 50px;
-            padding: 40px 20px;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            border-radius: 12px;
-            color: white;
-        }
-        
-        .page-header h1 {
-            font-size: 2.5em;
-            margin-bottom: 15px;
-            font-weight: 700;
-        }
-        
-        .page-header p {
-            font-size: 1.2em;
-            opacity: 0.95;
-        }
-        
-        .emoji-icon {
-            font-size: 1.5em;
-            margin-left: 10px;
-        }
-        
-        .section {
-            background: #ffffff;
-            border: 1px solid #e9e9e7;
-            border-radius: 8px;
-            padding: 30px;
-            margin-bottom: 25px;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
-        }
-        
-        .section-title {
-            font-size: 1.8em;
-            font-weight: 700;
-            margin-bottom: 20px;
-            color: #37352f;
-            border-bottom: 3px solid #667eea;
-            padding-bottom: 10px;
-        }
-        
-        .subsection-title {
-            font-size: 1.4em;
-            font-weight: 600;
-            margin: 25px 0 15px 0;
-            color: #37352f;
-        }
-        
-        .info-box {
-            background: #f7f6f3;
-            border-right: 4px solid #667eea;
-            padding: 20px;
-            margin: 20px 0;
-            border-radius: 4px;
-        }
-        
-        .warning-box {
-            background: #fff3cd;
-            border-right: 4px solid #ffc107;
-            padding: 20px;
-            margin: 20px 0;
-            border-radius: 4px;
-        }
-        
-        .success-box {
-            background: #d4edda;
-            border-right: 4px solid #28a745;
-            padding: 20px;
-            margin: 20px 0;
-            border-radius: 4px;
-        }
-        
-        .alert-box {
-            background: #f8d7da;
-            border-right: 4px solid #dc3545;
-            padding: 20px;
-            margin: 20px 0;
-            border-radius: 4px;
-        }
-        
-        .kupot-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 20px;
-            margin: 25px 0;
-        }
-        
-        .kupah-card {
-            background: white;
-            border: 2px solid #e9e9e7;
-            border-radius: 8px;
-            padding: 20px;
-            text-align: center;
-            transition: all 0.3s ease;
-        }
-        
-        .kupah-card:hover {
-            border-color: #667eea;
-            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.15);
-            transform: translateY(-2px);
-        }
-        
-        .kupah-name {
-            font-size: 1.3em;
-            font-weight: 700;
-            margin-bottom: 15px;
-            color: #37352f;
-        }
-        
-        .kupah-phone {
-            font-size: 1.1em;
-            color: #667eea;
-            font-weight: 600;
-            margin: 10px 0;
-        }
-        
-        .kupah-link {
-            display: inline-block;
-            margin-top: 10px;
-            padding: 10px 20px;
-            background: #667eea;
-            color: white;
-            text-decoration: none;
-            border-radius: 6px;
-            font-weight: 600;
-            transition: background 0.3s ease;
-        }
-        
-        .kupah-link:hover {
-            background: #764ba2;
-        }
-        
-        .timeline {
-            margin: 25px 0;
-            padding-right: 30px;
-        }
-        
-        .timeline-item {
-            position: relative;
-            padding-right: 30px;
-            margin-bottom: 30px;
-            border-right: 3px solid #667eea;
-        }
-        
-        .timeline-item::before {
-            content: '●';
-            position: absolute;
-            right: -10px;
-            top: 0;
-            color: #667eea;
-            font-size: 1.5em;
-        }
-        
-        .timeline-title {
-            font-size: 1.3em;
-            font-weight: 700;
-            color: #667eea;
-            margin-bottom: 10px;
-        }
-        
-        .timeline-content {
-            background: #f7f6f3;
-            padding: 15px;
-            border-radius: 6px;
-        }
-        
-        .facts-list {
-            list-style: none;
-            padding: 0;
-        }
-        
-        .facts-list li {
-            padding: 15px;
-            margin: 10px 0;
-            background: #f7f6f3;
-            border-right: 4px solid #667eea;
-            border-radius: 4px;
-        }
-        
-        .facts-list li strong {
-            color: #667eea;
-        }
-        
-        .button-group {
-            display: flex;
-            gap: 15px;
-            margin: 20px 0;
-            flex-wrap: wrap;
-        }
-        
-        .btn {
-            padding: 12px 25px;
-            border-radius: 6px;
-            text-decoration: none;
-            font-weight: 600;
-            display: inline-block;
-            transition: all 0.3s ease;
-        }
-        
-        .btn-primary {
-            background: #667eea;
-            color: white;
-        }
-        
-        .btn-primary:hover {
-            background: #764ba2;
-            transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
-        }
-        
-        .template-box {
-            background: #e7f3ff;
-            border: 2px dashed #667eea;
-            padding: 20px;
-            margin: 20px 0;
-            border-radius: 8px;
-        }
-        
-        .template-box h4 {
-            color: #667eea;
-            margin-bottom: 15px;
-            font-size: 1.2em;
-        }
-        
-        .template-text {
-            background: white;
-            padding: 15px;
-            border-radius: 4px;
-            font-family: monospace;
-            line-height: 1.8;
-            white-space: pre-wrap;
-        }
-        
-        .highlight {
-            background: linear-gradient(180deg, transparent 50%, #fff59d 50%);
-            font-weight: 600;
-        }
-        
-        .statistics {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
-            gap: 20px;
-            margin: 25px 0;
-        }
-        
-        .stat-card {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            padding: 25px;
-            border-radius: 8px;
-            text-align: center;
-        }
-        
-        .stat-number {
-            font-size: 2.5em;
-            font-weight: 700;
-            margin-bottom: 10px;
-        }
-        
-        .stat-label {
-            font-size: 0.9em;
-            opacity: 0.95;
-        }
-        
-        @media (max-width: 768px) {
-            body {
-                padding: 10px;
-            }
-            
-            .page-header {
-                padding: 30px 15px;
-            }
-            
-            .page-header h1 {
-                font-size: 1.8em;
-            }
-            
-            .page-header p {
-                font-size: 1em;
-            }
-            
-            .section {
-                padding: 20px 15px;
-            }
-            
-            .section-title {
-                font-size: 1.5em;
-            }
-            
-            .subsection-title {
-                font-size: 1.2em;
-            }
-            
-            .kupot-grid {
-                grid-template-columns: 1fr;
-            }
-            
-            .statistics {
-                grid-template-columns: 1fr;
-                gap: 15px;
-            }
-            
-            .stat-card {
-                padding: 20px;
-            }
-            
-            .stat-number {
-                font-size: 2em;
-            }
-            
-            .button-group {
-                flex-direction: column;
-            }
-            
-            .btn {
-                width: 100%;
-                text-align: center;
-            }
-            
-            ul, ol {
-                padding-right: 20px;
-            }
-            
-            .info-box, .warning-box, .success-box, .alert-box {
-                padding: 15px;
-            }
-        }
-        
-        @media (max-width: 480px) {
-            .page-header h1 {
-                font-size: 1.5em;
-            }
-            
-            .section-title {
-                font-size: 1.3em;
-            }
-            
-            .stat-number {
-                font-size: 1.8em;
-            }
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HPV הוא לא רק עניין של נשים</title>
+<meta name="description" content="למי חיסון ה־HPV בחינם, כמה מנות צריך ואיפה מתחסנים.">
+<meta property="og:title" content="HPV הוא לא רק עניין של נשים">
+<meta property="og:description" content="לנשים ולגברים. בוחרים גיל ורואים מחיר, מנות ומקום.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/secular-one@5/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/assistant@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/assistant@5/700.css">
+<style>
+:root{--ink:#23214d;--soft:#55537c;--bg:#fbfaff;--card:#fff;--pink:#4a45a6;--sun:#ffdcc0;--mint:#e8e7ff;--line:#e2e1f5;--peri:#5b59b0;--orange:#ffa35c}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Assistant',system-ui,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:1.0625rem}
+main,header,footer{max-width:40rem;margin:auto;padding-inline:1.25rem}
+h1,h2,h3{font-family:'Secular One','Assistant',system-ui,sans-serif;font-weight:400;line-height:1.2}
+h1{font-size:clamp(2.2rem,9vw,3.4rem)}
+h2{font-size:1.6rem;margin-bottom:.75rem}
+h3{font-size:1.15rem;margin:1.25rem 0 .25rem}
+header{padding-top:2.5rem}
+header p{color:var(--soft);margin-top:.75rem;font-size:1.15rem}
+section{margin-top:3.5rem}
+a{color:var(--pink);font-weight:700}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+ul{padding-inline-start:1.2rem}li{margin-bottom:.35rem}
+.picker{margin-top:1.75rem;border:0}
+.picker h2{font-size:1.15rem}
+.ages{display:flex;flex-wrap:wrap;gap:.5rem}
+.ages button{font:700 1rem 'Assistant',system-ui,sans-serif;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:99px;padding:.55rem 1.1rem;cursor:pointer}
+.ages button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.answer{margin-top:1rem;background:var(--card);border-radius:1.25rem;border:2px solid var(--ink);overflow:hidden}
+.answer[hidden]{display:none}
+.price{background:var(--sun);padding:1.1rem 1.25rem;font:400 2rem/1.15 'Secular One','Assistant',sans-serif}
+.price small{display:block;font:600 1rem 'Assistant',sans-serif;margin-top:.25rem}
+.body{padding:1.25rem}
+.doses{list-style:none;padding:0;display:flex;gap:.5rem;margin:.5rem 0 1rem}
+.doses li{flex:1;text-align:center;border:2px dashed var(--pink);border-radius:1rem;padding:.7rem .25rem;margin:0;line-height:1.3}
+.doses b{display:block;font:400 1.7rem 'Secular One',sans-serif;color:var(--pink)}
+.where{background:var(--mint);border-radius:.75rem;padding:.8rem 1rem;margin-top:.75rem}
+.kupot{display:grid;grid-template-columns:repeat(2,1fr);gap:.5rem;margin-top:1rem}
+.kupot a{background:var(--card);border:2px solid var(--line);border-radius:.9rem;padding:.8rem;text-decoration:none;color:var(--ink);text-align:center}
+.kupot span{display:block;color:var(--pink);direction:ltr}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;padding:.9rem 0}
+details>div{padding-bottom:1rem}
+.msg{background:var(--card);border-radius:.75rem;padding:1rem;white-space:pre-line}
+.copy{margin-top:.6rem;font:700 1rem 'Assistant',sans-serif;background:var(--ink);color:#fff;border:0;border-radius:99px;padding:.55rem 1.2rem;cursor:pointer}
+.men{background:var(--ink);color:#fff;border-radius:1.25rem;padding:1.5rem 1.25rem}.men p{margin-bottom:.8rem}.men a{color:var(--sun)}.men .big b{display:block;font:400 2.6rem/1.2 'Secular One',sans-serif;color:var(--sun)}.men .small{font-size:.9rem;opacity:.85}
+.field{display:block;font-weight:700;margin-top:1rem}.field input,.field select{display:block;width:100%;margin-top:.3rem;font:400 1rem 'Assistant',system-ui,sans-serif;color:var(--ink);background:var(--card);border:2px solid var(--line);border-radius:.75rem;padding:.7rem;min-height:3rem}
+#events{list-style:none;padding:0;margin-top:1rem}#events li{background:var(--card);border-radius:.75rem;padding:.7rem 1rem;margin-bottom:.5rem}#events b{display:block}#calendar .small{font-size:.9rem;color:var(--soft);margin-top:.6rem}
+.note{border-inline-start:4px solid var(--pink);padding-inline-start:1rem;margin-top:1rem}
+footer{margin-top:3.5rem;padding-block:1.5rem 2.5rem;border-top:1px solid var(--line);color:var(--soft);font-size:.95rem}
+header{margin-top:1rem;background:var(--peri);color:#fff;border-radius:2rem;padding:2.5rem 1.5rem;position:relative;overflow:hidden;width:calc(100% - 1.5rem);max-width:38.5rem}
+header::before,header::after{content:'';position:absolute;border:1px solid #ffffff55;border-radius:50%;width:17rem;height:12rem;inset-inline-end:-6rem;top:-5rem}
+header::after{width:11rem;height:15rem;inset-inline-end:-2rem;top:-7rem}
+header h1,header p{position:relative;z-index:1}header p{color:#fff}
+.ages{display:grid;grid-template-columns:repeat(6,1fr)}
+.ages button{grid-column:span 2;min-height:5rem;border:3px solid transparent;border-radius:1.5rem;padding:.5rem;background:var(--mint)}
+.ages button:nth-child(odd){background:var(--sun)}
+.ages button:nth-child(n+4){grid-column:span 3}
+.ages button[aria-pressed=true]{background:var(--peri);border-color:var(--ink);color:#fff}
+.answer{border:0;border-radius:1.75rem;box-shadow:0 10px 30px #5b59b026}
+.doses li{border:0;background:var(--mint)}
+.kupot a{border:0;border-radius:1.5rem;background:var(--mint)}
+.kupot a:nth-child(2),.kupot a:nth-child(3){background:var(--sun)}
+.men{background:var(--peri);border-radius:2rem}
+#events li,.msg{border-radius:1.25rem;border:1px solid var(--line)}
+.copy{background:var(--orange);color:var(--ink)}
+header a:focus-visible,.men a:focus-visible{outline-color:#fff}
+.jump{display:inline-block;margin-top:1rem;background:var(--orange);color:var(--ink);border-radius:99px;padding:.6rem 1.2rem;text-decoration:none;position:relative;z-index:1}
+main>section:first-child{margin-top:2rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-    <div class="page-header">
-        <h1><span class="emoji-icon">💉</span> מדריך חיסון HPV מקיף</h1>
-        <p>כל המידע שאתם צריכים על חיסון HPV - לנשים ולגברים</p>
-    </div>
+<header>
+<h1>HPV הוא לא רק עניין של נשים</h1>
+<p>החיסון מגן מפני סרטן, גם אצל גברים. הנה למה כדאי להתחסן, ומה מגיע לכם.</p>
+<p><a class="jump" href="#age">כבר משוכנעים? לבדוק מה מגיע לי</a></p>
+</header>
+<main>
+<section id="why"><h2>למה זה חשוב</h2>
+<p>HPV הוא נגיף נפוץ מאוד שעובר במגע מיני. רוב ההדבקות חולפות לבד, אבל חלקן גורמות ליבלות או לסרטן.</p>
+<ul>
+<li><b>אצל נשים:</b> סרטן צוואר הרחם, הנרתיק, הפות, פי הטבעת והלוע.</li>
+<li><b>אצל גברים:</b> סרטן הלוע והפה (הנפוץ ביותר), פי הטבעת והפין.</li>
+<li>בכל רגע נתון, כ־1 מכל 3 גברים בעולם נושא HPV באזור המין.</li>
+</ul>
+<p class="note">גרדסיל 9 מגן מפני 9 זנים, ויכול למנוע כ־90% ממקרי הסרטן ש־HPV גורם.</p>
+</section>
 
-    <!-- מידע כללי -->
-    <div class="section">
-        <h2 class="section-title"><span class="emoji-icon">📋</span> מה זה HPV ולמה זה חשוב?</h2>
-        
-        <div class="alert-box">
-            <h3><span class="emoji-icon">⚠️</span> זה לא רק לנשים!</h3>
-            <p><strong>HPV זה לא רק עניין של נשים.</strong> בשנים האחרונות יש עלייה משמעותית במקרי סרטן הקשורים ל-HPV בקרב גברים, במיוחד סרטן הלוע והפה.</p>
-            <p style="margin-top: 10px;"><strong>למה החיסון הורחב לגילאי 18-26?</strong></p>
-            <ul style="margin-right: 20px; margin-top: 10px;">
-                <li>רק כ-55% מהתלמידים בישראל מתחסנים נגד HPV בבתי הספר (לפי נתוני התנועה לחופש המידע, ינואר 2025)</li>
-                <li>במדינות כמו אוסטרליה, פורטוגל וספרד - שיעורי החיסון מעל 90%!</li>
-                <li>קיימים פערים גדולים בין יישובים, בין מרכז לפריפריה, ובין אוכלוסיות שונות</li>
-                <li>לכן הוחלט להרחיב את הזכאות עד גיל 26 - כדי לאפשר "השלמה" ולהגן על כמה שיותר אנשים</li>
-            </ul>
-        </div>
-        
-        <p><strong>Human Papillomavirus (HPV)</strong> הוא נגיף נפוץ מאוד המועבר במגע מיני. רוב האנשים נדבקים בו בשלב כלשהו בחייהם, אך במקרים מסוימים הוא עלול להוביל למחלות חמורות.</p>
-        
-        <h3 class="subsection-title">מחלות הקשורות ל-HPV:</h3>
-        <ul class="facts-list">
-            <li><strong>בנשים:</strong> סרטן צוואר הרחם, סרטן הנרתיק, סרטן הפות, יבלות באזור המין</li>
-            <li><strong>בגברים:</strong> סרטן הלוע והפה (הנפוץ ביותר!), סרטן פי הטבעת, סרטן הפין, יבלות באזור המין</li>
-            <li><strong>בשני המינים:</strong> סרטן הפה והלוע - <span class="highlight">בעלייה משמעותית בשנים האחרונות!</span></li>
-        </ul>
-        
-        <div class="warning-box" style="margin-top: 20px;">
-            <h4><span class="emoji-icon">⚠️</span> חשוב לדעת!</h4>
-            <p><strong>קונדום לא מגן באופן מלא מפני HPV.</strong> הנגיף יכול להימצא באזורי עור באזור המין שאינם מכוסים על ידי הקונדום, ולכן מועבר במגע עור-בעור באזור האברים המיניים.</p>
-            <p style="margin-top: 10px; font-weight: 600;">החיסון הוא הדרך היעילה ביותר להגנה מפני HPV!</p>
-            <p style="margin-top: 10px; font-size: 0.95em;">
-                💡 <strong>אבל שימו לב:</strong> החיסון מגן רק מפני HPV - עדיין חשוב להשתמש בקונדום למניעת מחלות מין אחרות והריון.
-            </p>
-        </div>
-        
-        <div class="statistics">
-            <div class="stat-card">
-                <div class="stat-number">1 מתוך 3</div>
-                <div class="stat-label">גברים בעולם נדבקים ב-HPV (31%)</div>
-            </div>
-            <div class="stat-card">
-                <div class="stat-number">1 מתוך 5</div>
-                <div class="stat-label">גברים נדבקים בזני HPV בסיכון גבוה (21%)</div>
-            </div>
-            <div class="stat-card">
-                <div class="stat-number">80%</div>
-                <div class="stat-label">מהאנשים הפעילים מינית נחשפים ל-HPV בחייהם</div>
-            </div>
-        </div>
-    </div>
+<section class="men"><h2>גברים, זה גם עליכם</h2>
+<p class="big"><b>פי 5 ויותר</b>מקרי סרטן לוע שמיוחסים ל־HPV אצל גברים לעומת נשים.</p>
+<p>בארה״ב: כ־13,600 גברים בשנה לעומת כ־2,400 נשים. זה יותר ממספר מקרי סרטן צוואר הרחם שמיוחסים לנגיף (כ־11,100).</p>
+<p class="small">נתוני <a href="https://cdc.gov/cancer/hpv/cases.html" target="_blank" rel="noopener">CDC, שנים 2018–2022</a>. אלה נתונים מארה״ב, ובישראל השיעורים עשויים להיות שונים.</p>
+<p>ומחקר בינלאומי מצא שהעלייה בסרטן הלוע אצל גברים <a href="https://academic.oup.com/jnci/article/115/12/1544/7246751" target="_blank" rel="noopener">נובעת כנראה כמעט כולה מ־HPV</a>.</p>
+<p>כאב גרון שלא עובר, קושי בבליעה או גוש בצוואר? לכו להיבדק.</p>
+</section>
 
-    <!-- החיסון -->
-    <div class="section">
-        <h2 class="section-title"><span class="emoji-icon">💊</span> אודות החיסון - גרדסיל 9</h2>
-        
-        <div class="success-box">
-            <h3><span class="emoji-icon">✅</span> החיסון הזמין בישראל</h3>
-            <p><strong>גרדסיל 9 (Gardasil 9)</strong> - החיסון היחיד הזמין כיום בישראל, מגן מפני 9 זני HPV:</p>
-            <ul>
-                <li>7 זני "סיכון גבוה": 16, 18, 31, 33, 45, 52, 58</li>
-                <li>2 זני "סיכון נמוך": 6, 11 (הגורמים ליבלות)</li>
-            </ul>
-            <p style="margin-top: 15px; font-size: 0.95em; color: #555;">
-                <strong>חשוב לדעת:</strong> קיימים למעלה מ-200 זני HPV, כאשר 12 מהם מוגדרים כ"סיכון גבוה". 
-                החיסון מגן מפני הזנים הנפוצים והמסוכנים ביותר.
-            </p>
-        </div>
-        
-        <h3 class="subsection-title">למי מומלץ?</h3>
-        <ul class="facts-list">
-            <li><strong>כיתה ח׳:</strong> בנים ובנות - <span class="highlight">חיסון חינם במסגרת תוכנית החיסונים</span></li>
-            <li><strong>עד גיל 18:</strong> השלמת חיסון בחינם בלשכות משרד הבריאות (טלפון: *5400) או בקופות החולים</li>
-            <li><strong>גילאי 18-26:</strong> <span class="highlight">חדש! החיסון חינם בסל הבריאות החל מספטמבר 2025</span> - בעקבות שיעורי חיסון נמוכים (כ-55%) בבתי הספר</li>
-            <li><strong>מעל גיל 26:</strong> ניתן להתחסן בתשלום (שווה לשקול!)</li>
-        </ul>
-        
-        <div class="info-box">
-            <h4><span class="emoji-icon">💡</span> יתרון לגיל צעיר</h4>
-            <p>מתחסנים מתחת לגיל 15 צריכים רק <strong>שתי מנות</strong> במקום שלוש, כי התגובה החיסונית טובה יותר!</p>
-        </div>
-    </div>
+<section><h2>זה עובד</h2>
+<p><b>החיסון</b> מונע הדבקה בזנים שגורמים לרוב מקרי סרטן צוואר הרחם.</p>
+<p><b>בדיקות הסקר</b> מוצאות שינויים טרום־סרטניים, ואפשר לטפל בהם לפני שהם הופכים לסרטן.</p>
+<p class="note"><b>מודעות, בדיקות וחיסון יחד</b> מונעים תחלואה. לכן חשוב להמשיך להתחסן ולהיבדק, כדי שהתחלואה תישאר נמוכה. בארה״ב, אצל נשים בגיל 20–31, הייתה <a href="https://pressroom.cancer.org/declines-in-cervical-cancer-hpv-vaccine" target="_blank" rel="noopener">ירידה של 27%</a> בתקופת החיסון.</p>
+</section>
 
-    <!-- לוח זמנים לחיסון -->
-    <div class="section">
-        <h2 class="section-title"><span class="emoji-icon">📅</span> לוח זמנים לחיסון</h2>
-        
-        <div class="info-box" style="margin-bottom: 25px;">
-            <h4><span class="emoji-icon">👶</span> גילאים 9-14: שתי מנות</h4>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-title">מנה ראשונה</div>
-                    <div class="timeline-content">
-                        <p><strong>מתי:</strong> מיד לאחר קבלת החלטה להתחסן</p>
-                        <p><strong>פעולה:</strong> קביעת תור + בקשת מרשם מרופא המשפחה</p>
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-title">מנה שנייה</div>
-                    <div class="timeline-content">
-                        <p><strong>מתי:</strong> 6 חודשים לאחר המנה הראשונה</p>
-                        <p><strong>תזכורת:</strong> הגדירו תזכורת ביומן שלכם או באפליקציית לוח השנה בטלפון</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-        
-        <div class="info-box">
-            <h4><span class="emoji-icon">👨‍🦱</span> גיל 15 ומעלה: שלוש מנות</h4>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-title">מנה ראשונה</div>
-                    <div class="timeline-content">
-                        <p><strong>מתי:</strong> מיד לאחר קבלת החלטה להתחסן</p>
-                        <p><strong>פעולה:</strong> קביעת תור + בקשת מרשם מרופא המשפחה</p>
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-title">מנה שנייה</div>
-                    <div class="timeline-content">
-                        <p><strong>מתי:</strong> 2 חודשים לאחר המנה הראשונה</p>
-                        <p><strong>תזכורת:</strong> הגדירו תזכורת ביומן שלכם או באפליקציית לוח השנה בטלפון</p>
-                    </div>
-                </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-title">מנה שלישית</div>
-                    <div class="timeline-content">
-                        <p><strong>מתי:</strong> 6 חודשים לאחר המנה הראשונה</p>
-                        <p><strong>תזכורת:</strong> הגדירו תזכורת ביומן שלכם או באפליקציית לוח השנה בטלפון</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-        
-        <div class="warning-box">
-            <h4><span class="emoji-icon">⏰</span> חשוב לזכור</h4>
-            <p>חידוש מרשם נדרש לפני כל מנה! מומלץ לבקש מראש כדי להימנע מעיכובים.</p>
-        </div>
-    </div>
+<section id="age"><div class="picker"><h2>בת/בן כמה את/ה?</h2><div class="ages"><button type="button" data-pick="school" aria-pressed="false" aria-controls="a-school">כיתות ז׳–ח׳</button><button type="button" data-pick="teen" aria-pressed="false" aria-controls="a-teen">עד 17</button><button type="button" data-pick="young" aria-pressed="false" aria-controls="a-young">18–26</button><button type="button" data-pick="army" aria-pressed="false" aria-controls="a-army">חיילים/ות</button><button type="button" data-pick="adult" aria-pressed="false" aria-controls="a-adult">27–45</button></div></div>
+<div aria-live="polite"><article class="answer" id="a-school" data-age="school" hidden><div class="price">חינם<small>בבית הספר, בנים ובנות</small></div><div class="body"><h3>2 מנות</h3><ul class="doses"><li><b>1</b>ביום שמתחילים</li><li><b>2</b>אחרי 6 חודשים</li></ul><p class="where">בכיתות ז׳–ח׳ החיסון ניתן בבית הספר. פספסתם? שאלו את אחות בית הספר.</p></div></article><article class="answer" id="a-teen" data-age="teen" hidden><div class="price">חינם<small>עד יום ההולדת ה־18</small></div><div class="body"><h3>מתחילים לפני גיל 15: 2 מנות</h3><ul class="doses"><li><b>1</b>ביום שמתחילים</li><li><b>2</b>אחרי 6 חודשים</li></ul><h3>מתחילים מכיתה ט׳ או מגיל 15: 3 מנות</h3><ul class="doses"><li><b>1</b>ביום שמתחילים</li><li><b>2</b>אחרי 1–2 חודשים</li><li><b>3</b>6 חודשים אחרי הראשונה</li></ul><p class="where">קובעים תור בלשכת הבריאות: <a href="tel:*5400">5400*</a></p><p><a href="#calendar">להוסיף את המנות ליומן</a></p></div></article><article class="answer" id="a-young" data-age="young" hidden><div class="price">חינם<small>עד יום ההולדת ה־27 (מאז ספטמבר 2025)</small></div><div class="body"><h3>מי שעוד לא התחסנו: 3 מנות</h3><ul class="doses"><li><b>1</b>ביום שמתחילים</li><li><b>2</b>אחרי 1–2 חודשים</li><li><b>3</b>6 חודשים אחרי הראשונה</li></ul><p>קיבלתם כבר מנה בעבר? אמרו לאחות, ייתכן שצריך פחות.</p><p class="where">בקופת החולים (<a href="#kupot">טלפונים</a>) או בלשכת הבריאות. בחלק מהמקומות יבקשו מרשם, שאלו כשקובעים תור.</p><p><a href="#calendar">להוסיף את המנות ליומן</a></p></div></article><article class="answer" id="a-army" data-age="army" hidden><div class="price">חינם<small>בשירות סדיר או קבע, עד יום ההולדת ה־27</small></div><div class="body"><h3>מי שעוד לא התחסנו: 3 מנות</h3><ul class="doses"><li><b>1</b>ביום שמתחילים</li><li><b>2</b>אחרי 1–2 חודשים</li><li><b>3</b>6 חודשים אחרי הראשונה</li></ul><p class="where">מקבלים או משלימים את הסדרה במסגרת צה״ל. פנו למרפאה ושאלו איפה מחסנים. השתחררתם באמצע? ממשיכים בקופה.</p><p><a href="#calendar">להוסיף את המנות ליומן</a></p></div></article><article class="answer" id="a-adult" data-age="adult" hidden><div class="price">בתשלום<small>גיל 27 עד 45, עם מרשם</small></div><div class="body"><p>החיסון פחות יעיל בגיל הזה, כי רבים כבר נחשפו לנגיף. דברו עם רופא/ה כדי להחליט אם כדאי לכם.</p><p class="where">מקבלים מרשם ומתחסנים דרך קופת החולים. המחיר תלוי בקופה ובביטוח המשלים.</p></div></article></div>
+<noscript><style>.answer[hidden]{display:block}</style></noscript>
 
-    <!-- איפה להתחסן -->
-    <div class="section">
-        <h2 class="section-title"><span class="emoji-icon">🏥</span> איפה להתחסן? - קופות החולים</h2>
-        
-        <p>החיסון זמין בכל קופות החולים. להלן פרטי הקשר וקישורים לקביעת תור:</p>
-        
-        <div class="kupot-grid">
-            <div class="kupah-card">
-                <div class="kupah-name">כללית</div>
-                <div class="kupah-phone">☎️ 2700*</div>
-                <a href="https://www.clalit.co.il" class="kupah-link" target="_blank">אתר כללית</a>
-                <p style="margin-top: 15px; font-size: 0.9em;">קביעת תור באפליקציה או באתר</p>
-            </div>
-            
-            <div class="kupah-card">
-                <div class="kupah-name">מכבי</div>
-                <div class="kupah-phone">☎️ 3555*</div>
-                <a href="https://www.maccabi4u.co.il" class="kupah-link" target="_blank">אתר מכבי</a>
-                <p style="margin-top: 15px; font-size: 0.9em;">מערכת דיגיטלית לקביעת תורים</p>
-            </div>
-            
-            <div class="kupah-card">
-                <div class="kupah-name">מאוחדת</div>
-                <div class="kupah-phone">☎️ 3833*</div>
-                <a href="https://www.meuhedet.co.il" class="kupah-link" target="_blank">אתר מאוחדת</a>
-                <p style="margin-top: 15px; font-size: 0.9em;">שירות זימון תורים אונליין</p>
-            </div>
-            
-            <div class="kupah-card">
-                <div class="kupah-name">לאומית</div>
-                <div class="kupah-phone">☎️ 507*</div>
-                <a href="https://www.leumit.co.il" class="kupah-link" target="_blank">אתר לאומית</a>
-                <p style="margin-top: 15px; font-size: 0.9em;">מוקד ואפליקציה לתורים</p>
-            </div>
-        </div>
-        
-        <div class="info-box">
-            <h4><span class="emoji-icon">📍</span> אפשרויות נוספות</h4>
-            <ul>
-                <li><strong>עד גיל 18:</strong> לשכות משרד הבריאות (טלפון *5400) או קופות החולים - חיסון חינם</li>
-                <li><strong>חיילים:</strong> זמין דרך "ביקור רופא" בצה"ל (בתשלום, עם מרשם צבאי)</li>
-                <li><strong>בתי מרקחת פרטיים:</strong> ניתן לרכוש עם מרשם</li>
-            </ul>
-        </div>
-    </div>
+</section>
 
-    <!-- בדיקות ומעקב -->
-    <div class="section">
-        <h2 class="section-title"><span class="emoji-icon">🔬</span> בדיקות ומעקב HPV</h2>
-        
-        <div class="alert-box">
-            <h4><span class="emoji-icon">🏥</span> מרכז HPV באיכילוב</h4>
-            <p><strong>מרכז ייחודי ראשון מסוגו בארץ</strong> למניעה, אבחון וטיפול בנגעים הקשורים ל-HPV בגברים ונשים.</p>
-            <p style="margin-top: 10px;">המרכז מתמחה במיוחד בבדיקות וטיפול בגברים, כולל גילוי מוקדם של נגעים בחלל הפה והלוע.</p>
-            <ul style="margin: 15px 0; margin-right: 20px;">
-                <li>📞 <strong>טלפון:</strong> 052-4262370</li>
-                <li>🌐 <strong>אתר:</strong> <a href="https://www.tasmc.org.il/unit-index-page/surgery/maxillo-facial/hpv-center/" target="_blank" style="color: #667eea;">מרכז HPV איכילוב</a></li>
-                <li>📍 <strong>מיקום:</strong> בית חולים איכילוב (סוראסקי), תל אביב</li>
-            </ul>
-            <p style="margin-top: 10px; font-weight: 600;">במרכז: בדיקות מקדימות, מעקב, טיפול בנגעים, מחקר וייעוץ</p>
-        </div>
-        
-        <div class="info-box" style="margin-top: 25px;">
-            <h4><span class="emoji-icon">🔬</span> בדיקות HPV בקופות החולים</h4>
-            <p>כל קופות החולים מציעות בדיקות לאיתור HPV במסגרת הסל הבריאותי:</p>
-            <ul style="margin: 15px 0; margin-right: 20px; line-height: 1.8;">
-                <li><strong>כללית:</strong> בדיקות HPV ומשטח צוואר הרחם במרפאות הנשים</li>
-                <li><strong>מכבי:</strong> בדיקות סקר לגילוי מוקדם - במרפאות או בדיקה עצמית ביתית (פיילוט)</li>
-                <li><strong>מאוחדת:</strong> בדיקות HPV עצמיות (פיילוט בירושלים, התרחבות ארצית בקרוב)</li>
-                <li><strong>לאומית:</strong> בדיקות סקר במרפאות הקופה</li>
-            </ul>
-            <p style="margin-top: 10px; font-size: 0.95em;">
-                💡 פנו לקופת החולים שלכם לקביעת תור לבדיקות או לקבלת מידע נוסף
-            </p>
-        </div>
+<section id="calendar"><h2>תזכורות ליומן לכל המנות</h2>
+<p>בוחרים תאריך ומוסיפים ליומן. שום פרט לא נשלח או נשמר.</p>
+<label class="field">תאריך המנה הראשונה (שקיבלתם או שתכננתם)<input type="date" id="first"></label>
+<label class="field">כמה מנות?<select id="plan"><option value="3">3 מנות (התחלה מגיל 15 או מכיתה ט׳)</option><option value="2">2 מנות (התחלה לפני גיל 15)</option></select></label>
+<ol id="events" aria-live="polite"></ol>
+<button type="button" class="copy" id="ics" data-ics hidden>הורדת כל התזכורות ליומן</button>
+<p class="small">ההורדה לא עובדת מתוך אינסטגרם? פתחו את העמוד בדפדפן, או השתמשו בקישורי Google Calendar.</p>
+<p class="note">איחרתם? בדרך כלל לא מתחילים מחדש. פנו לאחות ותאמו את המנה הבאה.</p>
+</section>
 
-        <div class="success-box" style="margin-top: 25px;">
-            <h4><span class="emoji-icon">ℹ️</span> איפה אפשר להיבדק ל-HPV?</h4>
-            <p><strong>בדיקות HPV זמינות במקומות הבאים:</strong></p>
-            <ul style="margin-right: 20px; line-height: 1.8; margin-top: 10px;">
-                <li><strong>נשים:</strong> רופא/ת נשים (גינקולוג/ית) - בדיקת משטח צוואר הרחם</li>
-                <li><strong>גברים:</strong> רופא/ת עור ומין, או רופא/ת פה ולסת</li>
-                <li><strong>מרכז HPV באיכילוב:</strong> מתמחה בבדיקות וטיפול ב-HPV, במיוחד לגברים</li>
-            </ul>
-            <p style="margin-top: 15px; font-weight: 600;">
-                💡 ניתן לקבוע תור דרך קופות החולים או להתייעץ עם רופא המשפחה
-            </p>
-        </div>
-    </div>
+<section><h2>בדיקות</h2>
+<h3>נשים</h3><p>בדיקות סקר לצוואר הרחם דרך רופא/ת נשים בקופה.</p>
+<h3>גברים</h3><p>אין כיום בדיקת HPV מאושרת לגברים. אם יש יבלת, נגע או משהו שמטריד אתכם, פנו לרופא/ת עור ומין, או לרופא/ת אף אוזן גרון או פה ולסת אם זה בפה או בגרון.</p>
+<h3>מרכז HPV באיכילוב (בתשלום)</h3>
+<p>בדיקה, ייעוץ וטיפול לגברים ולנשים. <a href="tel:0524262370" dir="ltr" style="white-space:nowrap">052-4262370</a><br><a href="https://www.tasmc.org.il/unit-index-page/surgery/maxillo-facial/hpv-center/" target="_blank" rel="noopener">לאתר המרכז</a></p>
+</section>
 
-    <!-- משאבים נוספים -->
-    <div class="section">
-        <h2 class="section-title"><span class="emoji-icon">📚</span> משאבים ומידע נוסף</h2>
-        
-        <div class="info-box">
-            <h3><span class="emoji-icon">🎗️</span> האגודה למלחמה בסרטן</h3>
-            <p><strong>עמדת האגודה הישראלית למלחמה בסרטן בנושא חיסון HPV</strong></p>
-            <p style="margin-top: 10px;">
-                <strong>באתר האגודה תמצאו:</strong>
-            </p>
-            <ul style="margin-right: 20px; line-height: 1.8; margin-top: 10px;">
-                <li>מידע מקיף על נגיף HPV והשפעותיו</li>
-                <li>הסבר מפורט על החיסון גרדסיל 9</li>
-                <li>המלצות משרד הבריאות וזמינות החיסון</li>
-                <li>יעילות ובטיחות החיסון - עמדה רפואית מבוססת</li>
-                <li>מידע על חיסון במצבים מיוחדים</li>
-            </ul>
-            <p style="margin-top: 15px;">
-                🌐 <a href="https://www.cancer.org.il/articles/6028/" target="_blank" style="color: #667eea; font-weight: 600;">לעמדת האגודה המלאה על חיסון HPV - לחצו כאן</a>
-            </p>
-        </div>
-        
-        <div class="info-box" style="margin-top: 25px;">
-            <h3><span class="emoji-icon">💜</span> דלת פתוחה - OpenDoor</h3>
-            <p>ארגון המספק מידע, ייעוץ ותמיכה בנושאי מיניות ובריאות מינית לקהילת הלהט"ב והקהילה הכללית.</p>
-            <p style="margin-top: 10px;">
-                <strong>באתר של דלת פתוחה תמצאו:</strong>
-            </p>
-            <ul style="margin-right: 20px; line-height: 1.8; margin-top: 10px;">
-                <li>מידע מקיף על מחלות המועברות במגע מיני (STIs)</li>
-                <li>מידע על HPV והגנה מפני נגיף</li>
-                <li>ייעוץ מקצועי וסודי בנושאי מיניות ובריאות</li>
-                <li>מידע על חיסונים ובריאות מינית</li>
-            </ul>
-            <p style="margin-top: 15px;">
-                🌐 <a href="https://www.opendoor.org.il/%D7%9E%D7%97%D7%9C%D7%95%D7%AA-%D7%91%D7%9E%D7%92%D7%A2-%D7%9E%D7%99%D7%A0%D7%99" target="_blank" style="color: #667eea; font-weight: 600;">למידע המלא על HPV ובריאות מינית - לחצו כאן</a>
-            </p>
-        </div>
-    </div>
+<section><h2>לבקש בלי ללכת לרופא</h2><p>בקופות אפשר לפנות לרופא/ה דרך האתר או האפליקציה. מעתיקים הודעה מכאן ומדביקים שם.</p>
+<p><a href="https://www.maccabi4u.co.il/31276/digital-services/communication/request_office_doctor/" target="_blank" rel="noopener">מכבי: בקשה מהרופא/ה</a> (לרופא/ה שביקרתם אצלו ב־18 החודשים האחרונים)<br>בכללית, מאוחדת ולאומית: חפשו באפליקציה ״פנייה לרופא״.</p><details><summary>בקשת מרשם למנה ראשונה</summary><div><p class="msg">שלום,
+אשמח לקבל מרשם לחיסון HPV (גרדסיל 9), מנה ראשונה.
+שם מלא: 
+גיל: 
+תודה!</p><button type="button" class="copy">העתקת ההודעה</button></div></details><details><summary>מרשם למנה שנייה או שלישית</summary><div><p class="msg">שלום,
+התחלתי את סדרת חיסוני ה־HPV בתאריך ____.
+אשמח לקבל מרשם למנה הבאה.
+תודה!</p><button type="button" class="copy">העתקת ההודעה</button></div></details><details><summary>קביעת תור לחיסון</summary><div><p class="msg">שלום,
+אשמח לקבוע תור לחיסון HPV (גרדסיל 9).
+תודה!</p><button type="button" class="copy">העתקת ההודעה</button></div></details></section>
+<section id="kupot"><h2>קביעת תור בקופה</h2><p>מעדיפים לדבר עם מישהו? לוחצים כדי להתקשר.</p><div class="kupot"><a href="tel:*2700"><b>כללית</b><span>2700*</span></a><a href="tel:*3555"><b>מכבי</b><span>3555*</span></a><a href="tel:*3833"><b>מאוחדת</b><span>3833*</span></a><a href="tel:*507"><b>לאומית</b><span>507*</span></a></div></section>
 
-    <!-- טמפלייטים -->
-    <div class="section">
-        <h2 class="section-title"><span class="emoji-icon">📝</span> טמפלייטים לבקשות</h2>
-        
-        <div class="template-box">
-            <h4>📧 טמפלייט לבקשת מרשם ראשוני</h4>
-            <div class="template-text">שלום רב,
+<section><h2>ומה עושה אוסטרליה?</h2>
+<p>היא בדרך להיות המדינה הראשונה שמבערת את סרטן צוואר הרחם, עם יעד לשנת 2035:</p>
+<ul><li>חיסון בבתי הספר לבנות ולבנים</li><li>בדיקת HPV כבדיקת הסקר</li><li>ב־2021, לראשונה, <a href="https://www1.racgp.org.au/newsgp/clinical/australia-set-for-world-first-cervical-cancer-elim" target="_blank" rel="noopener">אף אישה מתחת לגיל 25</a> לא אובחנה עם המחלה</li></ul>
+<p>וגם שם צריך להמשיך לעבוד: <a href="https://english.news.cn/20261118/6f77de79e45e42e599f726552b8aa785/c.html" target="_blank" rel="noopener">שיעורי ההתחסנות ירדו</a> ב־2025 אל מתחת ל־80%.</p>
+</section>
 
-אני מעוניין/ת להתחסן בחיסון HPV (גרדסיל 9) במסגרת סל הבריאות 2025.
-
-אבקש לקבל מרשם למנה הראשונה של החיסון.
-
-פרטי:
-- שם מלא: [השלימו]
-- תעודת זהות: [השלימו]
-- גיל: [השלימו]
-
-תודה רבה,
-[שמכם]</div>
-        </div>
-        
-        <div class="template-box">
-            <h4>📧 טמפלייט לחידוש מרשם (מנה שנייה/שלישית)</h4>
-            <div class="template-text">שלום רב,
-
-התחלתי את סדרת חיסוני HPV ביום [תאריך המנה הראשונה].
-
-אני מעוניין/ת לקבל מרשם למנה ה-[שנייה/שלישית] של החיסון.
-
-בהתאם ללוח הזמנים, המנה הבאה אמורה להינתן בסביבות [תאריך משוער].
-
-תודה רבה,
-[שמכם]</div>
-        </div>
-        
-        <div class="template-box">
-            <h4>📧 טמפלייט לקביעת תור לחיסון</h4>
-            <div class="template-text">שלום,
-
-אני מעוניין/ת לקבוע תור לחיסון HPV (גרדסיל 9).
-
-יש ברשותי מרשם בתוקף מרופא המשפחה.
-
-אנא עדכנוני במועדים הזמינים.
-
-תודה,
-[שמכם]</div>
-        </div>
-    </div>
-
-    <!-- תזכורות -->
-    <!-- שאלות נפוצות -->
-    <div class="section">
-        <h2 class="section-title"><span class="emoji-icon">❓</span> שאלות נפוצות</h2>
-        
-        <div style="margin: 20px 0;">
-            <h3 class="subsection-title">האם החיסון בטוח?</h3>
-            <p>כן! החיסון נבדק בקפדנות ומאושר לשימוש במדינות רבות בעולם. תופעות לוואי נדירות וקלות (כאב במקום הזריקה, חום קל).</p>
-        </div>
-        
-        <div style="margin: 20px 0;">
-            <h3 class="subsection-title">האם קונדום מגן מפני HPV?</h3>
-            <div class="warning-box">
-                <p><strong>קונדום מפחית את הסיכון להידבקות ב-HPV, אבל לא מגן באופן מלא.</strong></p>
-                <p style="margin-top: 10px;">HPV יכול להימצא באזורי עור באזור המין שאינם מכוסים על ידי הקונדום. הנגיף מועבר במגע עור-בעור באזור האברים המיניים, ולא רק דרך נוזלי גוף.</p>
-                <p style="margin-top: 10px; font-weight: 600;">החיסון הוא הדרך היעילה והבטוחה ביותר להגנה מפני HPV!</p>
-                <p style="margin-top: 10px; font-size: 1em; padding: 15px; background: #fff3cd; border-radius: 6px;">
-                    <strong>⚠️ חשוב:</strong> החיסון מגן רק מפני HPV. <strong>עדיין חשוב להשתמש בקונדום</strong> למניעת מחלות מין אחרות (כמו כלמידיה, עגבת, HIV ועוד) ולמניעת הריון לא רצוי.
-                </p>
-            </div>
-        </div>
-        
-        <div style="margin: 20px 0;">
-            <h3 class="subsection-title">האם יש צורך להתחסן אם כבר התחלתי להיות פעיל/ה מינית?</h3>
-            <p>כן! גם אם נחשפת ל-HPV בעבר, החיסון עדיין מגן מפני זנים נוספים שטרם נחשפת אליהם. קיימים 9 זנים שהחיסון מגן מפניהם, והסיכוי שנחשפת לכולם נמוך.</p>
-        </div>
-        
-        <div style="margin: 20px 0;">
-            <h3 class="subsection-title">כמה עולה החיסון?</h3>
-            <ul class="facts-list">
-                <li><strong>עד גיל 18:</strong> חינם במסגרת תוכנית החיסונים, בקופות החולים או בלשכות משרד הבריאות (*5400)</li>
-                <li><strong>גילאי 18-26:</strong> <span class="highlight">חינם בסל הבריאות 2025!</span> (החל מספטמבר 2025)</li>
-                <li><strong>מעל גיל 26:</strong> תשלום פרטי - המחיר משתנה בהתאם לקופת החולים ובית המרקחת</li>
-            </ul>
-            <p style="margin-top: 15px; font-size: 0.95em; color: #555;">
-                💡 <strong>רוצים בדיקות?</strong> מרכז HPV באיכילוב מציע בדיקות ומעקב<br>
-                📞 052-4262370
-            </p>
-        </div>
-        
-        <div style="margin: 20px 0;">
-            <h3 class="subsection-title">האם גברים באמת צריכים להתחסן?</h3>
-            <div class="alert-box">
-                <p><strong>בהחלט כן!</strong> גברים יכולים לחלות בסרטן הלוע והפה (הנפוץ ביותר!), סרטן פי הטבעת והפין עקב HPV. בנוסף, החיסון מגן על בני/בנות הזוג שלהם.</p>
-                <p style="margin-top: 15px;"><strong>שיעורי ההידבקות (מחקר עולמי 2023):</strong></p>
-                <ul style="margin-right: 20px; margin-top: 10px;">
-                    <li><strong>1 מתוך 3 גברים בעולם (31%)</strong> נדבקים ב-HPV במהלך חייהם</li>
-                    <li><strong>1 מתוך 5 גברים (21%)</strong> נדבקים בזני HPV בסיכון גבוה לסרטן</li>
-                    <li>השכיחות הגבוהה ביותר בגילאי 25-29, אבל נשארת גבוהה לאורך כל החיים</li>
-                    <li>גברים שמקיימים יחסי מין עם גברים נמצאים בסיכון מוגבר במיוחד לסרטן פי הטבעת והלוע</li>
-                    <li><strong>חשוב:</strong> קונדום לא מגן באופן מלא מפני HPV - החיסון הוא ההגנה הטובה ביותר!</li>
-                </ul>
-                <p style="margin-top: 15px; font-weight: 600; font-size: 1.05em;">זה לא רק עניין אישי - זו גם אחריות חברתית. החיסון מגן עליך ועל הסובבים אותך.</p>
-            </div>
-        </div>
-    </div>
-
-    <!-- מקורות מידע -->
-    <div class="section">
-        <h2 class="section-title"><span class="emoji-icon">📚</span> מקורות מידע ומשאבים נוספים</h2>
-        
-        <p style="margin-bottom: 20px;">כל המידע בדף זה מבוסס על מקורות רפואיים מהימנים ועדכניים:</p>
-        
-        <div class="info-box">
-            <h4><span class="emoji-icon">🏥</span> מקורות רפואיים ישראליים</h4>
-            <ul style="line-height: 2; margin-right: 20px;">
-                <li><strong>מרכז HPV באיכילוב:</strong> מרכז ייחודי למניעה, אבחון וטיפול<br>
-                    🌐 <a href="https://www.tasmc.org.il/unit-index-page/surgery/maxillo-facial/hpv-center/" target="_blank" style="color: #667eea;">https://www.tasmc.org.il/hpv-center</a><br>
-                    📞 052-4262370
-                </li>
-                <li><strong>משרד הבריאות - תוכנית החיסונים:</strong><br>
-                    🌐 <a href="https://www.health.gov.il" target="_blank" style="color: #667eea;">www.health.gov.il</a><br>
-                    📞 לשכות משרד הבריאות: *5400
-                </li>
-                <li><strong>התנועה לחופש המידע - נתוני התחסנות HPV בישראל:</strong><br>
-                    נתונים שנחשפו בעקבות עתירה: רק 55% מהתלמידים מתחסנים נגד HPV<br>
-                    🌐 <a href="https://www.meida.org.il/16427" target="_blank" style="color: #667eea;">נתוני התחסנות לפי יישובים</a>
-                </li>
-                <li><strong>סל הבריאות 2025:</strong> הרחבת חיסון HPV לגילאי 18-26<br>
-                    החל מספטמבר 2025 - בעקבות שיעורי החיסון הנמוכים
-                </li>
-            </ul>
-        </div>
-        
-        <div class="info-box">
-            <h4><span class="emoji-icon">🌍</span> מקורות בינלאומיים</h4>
-            <ul style="line-height: 2; margin-right: 20px;">
-                <li><strong>National Cancer Institute (NCI) - ארה"ב:</strong><br>
-                    מידע מקיף על HPV וסרטן מהמכון הלאומי לסרטן<br>
-                    🌐 <a href="https://www.cancer.gov/about-cancer/causes-prevention/risk/infectious-agents/hpv-and-cancer" target="_blank" style="color: #667eea;">HPV and Cancer - NCI</a>
-                </li>
-                <li><strong>ארגון הבריאות העולמי (WHO):</strong><br>
-                    מידע על HPV, סרטן והחיסון<br>
-                    🌐 <a href="https://www.who.int/news-room/fact-sheets/detail/human-papilloma-virus-and-cancer" target="_blank" style="color: #667eea;">WHO - HPV and Cancer</a>
-                </li>
-                <li><strong>CDC (Centers for Disease Control):</strong><br>
-                    הנחיות על חיסון HPV ולוחות זמנים<br>
-                    🌐 <a href="https://www.cdc.gov/vaccines/vpd/hpv/" target="_blank" style="color: #667eea;">CDC - HPV Vaccination</a>
-                </li>
-                <li><strong>The Lancet Global Health (2023):</strong><br>
-                    מחקר עולמי על שכיחות HPV בגברים - מטה-אנליזה של 65 מחקרים מ-35 מדינות<br>
-                    נתונים: 1 מתוך 3 גברים (31%) נדבקים ב-HPV | 1 מתוך 5 גברים (21%) נדבקים בזני HPV בסיכון גבוה<br>
-                    🌐 <a href="https://www.thelancet.com/journals/langlo/article/PIIS2214109X(23)00305-4/fulltext" target="_blank" style="color: #667eea;">Lancet Global Health - HPV in Men</a>
-                </li>
-            </ul>
-        </div>
-        
-        <div class="info-box">
-            <h4><span class="emoji-icon">🏥</span> קופות חולים - מידע על החיסון</h4>
-            <ul style="line-height: 2; margin-right: 20px;">
-                <li><strong>כללית:</strong> 
-                    🌐 <a href="https://www.clalit.co.il/he/myrights/vaccines/Pages/papilloma-vaccine.aspx" target="_blank" style="color: #667eea;">מידע על חיסון גרדסיל 9</a>
-                </li>
-                <li><strong>מכבי:</strong> 
-                    🌐 <a href="https://www.maccabi4u.co.il/15353-he/Maccabi.aspx" target="_blank" style="color: #667eea;">נגיף הפפילומה HPV</a>
-                </li>
-                <li><strong>מאוחדת:</strong> 
-                    🌐 <a href="https://www.meuhedet.co.il" target="_blank" style="color: #667eea;">www.meuhedet.co.il</a> - חיפוש "חיסון HPV"
-                </li>
-                <li><strong>לאומית:</strong> 
-                    🌐 <a href="https://www.leumit.co.il/heb/Life/FamilyHealth/familyhealth/articlegalleryitem,5165/" target="_blank" style="color: #667eea;">על בריאות המשפחה - פפילומה</a>
-                </li>
-            </ul>
-        </div>
-        
-        <div class="success-box">
-            <h4><span class="emoji-icon">✨</span> נתונים עיקריים מהמקורות</h4>
-            <ul style="line-height: 2; margin-right: 20px;">
-                <li>🔬 קיימים למעלה מ-200 זני HPV, 12 מהם "סיכון גבוה" לסרטן (NCI)</li>
-                <li>👥 כמעט כל האנשים הפעילים מינית נחשפים ל-HPV בתוך חודשים עד שנתיים מהתחלת הפעילות המינית (NCI)</li>
-                <li>👨 <strong>1 מתוך 3 גברים בעולם (31%) נדבקים ב-HPV</strong> (Lancet Global Health, 2023)</li>
-                <li>👨 <strong>1 מתוך 5 גברים (21%) נדבקים בזני HPV בסיכון גבוה</strong> (Lancet Global Health, 2023)</li>
-                <li>💉 גרדסיל 9 מגן מפני 9 זנים - כולל 7 זנים שגורמים לרוב סוגי הסרטן הקשורים ב-HPV (NCI)</li>
-                <li>🎯 החיסון מונע עד 90% מהסרטנים הנגרמים על ידי HPV (NCI)</li>
-                <li>🇮🇱 בישראל: חיסון חינם עד גיל 26 (החל מספטמבר 2025)</li>
-                <li>📊 שיעורי חיסון בישראל: כ-55% בבתי ספר (לכן הורחב לגילאי 18-26)</li>
-            </ul>
-        </div>
-    </div>
-
-    <!-- סיכום -->
-    <div class="section">
-        <h2 class="section-title"><span class="emoji-icon">🎯</span> סיכום - צעדים לפעולה</h2>
-        
-        <div class="button-group">
-            <a href="#" class="btn btn-primary">1️⃣ דברו עם רופא המשפחה</a>
-            <a href="#" class="btn btn-primary">2️⃣ קבלו מרשם</a>
-            <a href="#" class="btn btn-primary">3️⃣ קבעו תור בקופה</a>
-        </div>
-        
-        <div class="success-box" style="margin-top: 25px;">
-            <h4><span class="emoji-icon">💡</span> טיפים חשובים:</h4>
-            <ul style="margin-right: 20px; line-height: 1.8;">
-                <li>הגדירו תזכורת ביומן או באפליקציית לוח השנה בטלפון למנות הבאות</li>
-                <li>המנה השנייה: 2 חודשים אחרי הראשונה (או 6 חודשים למעלה מגיל 15)</li>
-                <li>המנה השלישית (מעל גיל 15): 6 חודשים אחרי המנה הראשונה</li>
-                <li>תשמרו את המרשמים והתאריכים במקום נגיש</li>
-            </ul>
-        </div>
-        
-        <div class="success-box" style="margin-top: 30px;">
-            <h3><span class="emoji-icon">💪</span> זכרו!</h3>
-            <p style="font-size: 1.1em; line-height: 1.8;">
-                חיסון HPV הוא אחד הכלים החשובים ביותר למניעת סרטן. זה לא רק עבורכם - זה גם הגנה על אנשים אחרים סביבכם. 
-                <strong>התחסנות היא מעשה של אחריות אישית וחברתית.</strong>
-            </p>
-        </div>
-    </div>
-
-    <!-- פוטר -->
-    <div style="text-align: center; margin-top: 50px; padding: 30px; background: #f7f6f3; border-radius: 8px;">
-        <p style="font-size: 0.9em; color: #666; line-height: 1.8;">
-            <strong>מידע זה הוא למטרות הסברה בלבד ואינו מהווה ייעוץ רפואי.</strong><br>
-            יש להתייעץ עם רופא לפני קבלת החלטות רפואיות.<br>
-            המידע עודכן לאחרונה: אוקטובר 2025
-        </p>
-        <p style="margin-top: 20px; font-size: 1.1em;">
-            💜 בריאות טובה לכולנו! 💜
-        </p>
-    </div>
+<section><h2>שאלות נפוצות</h2><details><summary>אני כבר לא בתיכון. עדיין כדאי להתחסן?</summary><div><p><b>כן.</b> עד יום ההולדת ה־27 החיסון בחינם, גם אם כבר התחלתם לקיים יחסי מין. הוא יעיל ביותר לפני חשיפה לנגיף, אבל גם אם נחשפתם לזן אחד, הוא מגן מפני זנים נוספים שעוד לא פגשתם.</p><p>בגיל 27 עד 45 החיסון בתשלום, וכדאי להחליט יחד עם רופא/ה.</p></div></details><details><summary>החיסון בטוח?</summary><div><p>החיסון בטוח ונמצא בשימוש נרחב בעולם. תופעות נפוצות: כאב, אדמומיות ונפיחות במקום הזריקה. אפשריים גם חום, כאב ראש, בחילה ועייפות. לפעמים, בעיקר אצל בני נוער, יש התעלפות, ולכן ממתינים 15 דקות.</p><p>לא מתחסנים אחרי תגובה אלרגית חמורה למנה קודמת או לאחד ממרכיבי החיסון. בהיריון דוחים עד אחרי הלידה. בהנקה אפשר להתחסן.</p></div></details><details><summary>קונדום מספיק?</summary><div><p>הוא מקטין את הסיכון אבל לא מגן לגמרי, כי הנגיף עובר גם במגע עור בעור. עדיין חשוב להשתמש בו נגד מחלות מין אחרות והיריון.</p></div></details><details><summary>התחסנתי. צריך להמשיך להיבדק?</summary><div><p>כן. החיסון לא מגן מפני כל הזנים. המשיכו בבדיקות סקר לצוואר הרחם לפי הנחיית רופא/ת הנשים.</p></div></details><details><summary>איך יודעים אם כבר התחסנתי?</summary><div><p>בודקים בפנקס החיסונים או באזור האישי הממשלתי, או שואלים בקופה.</p></div></details></section>
+<section><h2>מקורות</h2><ul><li><a href="https://www.maccabi4u.co.il/eligibilites/3151/" target="_blank" rel="noopener">מכבי: חיסון בגיל 18–26, כולל חיילים</a></li><li><a href="https://wikirefua.org.il/w/index.php/%D7%97%D7%99%D7%A1%D7%95%D7%9F_%D7%A0%D7%92%D7%93_%D7%96%D7%99%D7%94%D7%95%D7%9E%D7%99%D7%9D_%D7%94%D7%A0%D7%92%D7%A8%D7%9E%D7%99%D7%9D_%D7%A2%D7%9C_%D7%99%D7%93%D7%99_%D7%A0%D7%92%D7%99%D7%A3_%D7%94%D7%A4%D7%A4%D7%99%D7%9C%D7%95%D7%9E%D7%94_%D7%91%D7%90%D7%93%D7%9D_-_Human_papillomavirus_vaccines" target="_blank" rel="noopener">תדריך החיסונים של משרד הבריאות (ויקירפואה)</a></li><li><a href="https://www.cancer.org.il/articles/6028/" target="_blank" rel="noopener">האגודה למלחמה בסרטן: עמדה בנושא החיסון</a></li><li><a href="https://www.opendoor.org.il/%D7%9E%D7%97%D7%9C%D7%95%D7%AA-%D7%91%D7%9E%D7%92%D7%A2-%D7%9E%D7%99%D7%A0%D7%99" target="_blank" rel="noopener">דלת פתוחה: מידע וייעוץ על מחלות מין</a></li><li><a href="https://www.cancer.gov/about-cancer/causes-prevention/risk/infectious-agents/hpv-and-cancer" target="_blank" rel="noopener">NCI: HPV וסרטן</a></li><li><a href="https://cdc.gov/cancer/hpv/cases.html" target="_blank" rel="noopener">CDC: מקרי סרטן הקשורים ל־HPV בשנה</a></li><li><a href="https://academic.oup.com/jnci/article/115/12/1544/7246751" target="_blank" rel="noopener">JNCI 2023: מגמות בסרטן הלוע בעולם</a></li><li><a href="https://www.cdc.gov/std/hpv/stdfact-hpv-and-men.htm" target="_blank" rel="noopener">CDC: HPV וגברים</a></li><li><a href="https://www.thelancet.com/journals/langlo/article/PIIS2214109X(23)00305-4/fulltext" target="_blank" rel="noopener">Lancet Global Health 2023: שכיחות HPV בגברים</a></li><li><a href="https://www.meida.org.il/16427" target="_blank" rel="noopener">התנועה לחופש המידע: שיעורי התחסנות לפי יישוב</a></li></ul></section>
+</main>
+<footer><p>המידע להסברה בלבד ואינו ייעוץ רפואי. לפני החלטה, התייעצו עם רופא/ה.</p><p>עודכן: דצמבר 2026</p></footer>
+<script>
+const picks=document.querySelectorAll('[data-pick]');
+picks.forEach(b=>b.addEventListener('click',()=>{
+  picks.forEach(x=>x.setAttribute('aria-pressed',x===b));
+  document.querySelectorAll('.answer').forEach(c=>c.hidden=c.dataset.age!==b.dataset.pick);
+}));
+document.querySelectorAll('.copy:not([data-ics])').forEach(b=>b.addEventListener('click',async()=>{
+  const p=b.previousElementSibling;
+  try{await navigator.clipboard.writeText(p.innerText);b.textContent='ההודעה הועתקה';}
+  catch(e){getSelection().selectAllChildren(p);b.textContent='סומן, אפשר להעתיק';}
+}));
+const first=document.getElementById('first'),plan=document.getElementById('plan'),list=document.getElementById('events'),ics=document.getElementById('ics');
+let events=[];
+const pad=n=>String(n).padStart(2,'0');
+const stamp=d=>d.getFullYear()+pad(d.getMonth()+1)+pad(d.getDate());
+const addDays=(d,n)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()+n);
+function addMonths(d,n){const x=new Date(d.getFullYear(),d.getMonth()+n,1);x.setDate(Math.min(d.getDate(),new Date(x.getFullYear(),x.getMonth()+1,0).getDate()));return x;}
+const weekday=d=>d.getDay()===5?addDays(d,2):d.getDay()===6?addDays(d,1):d;
+function draw(){
+  list.textContent='';events=[];ics.hidden=true;
+  if(!first.value)return;
+  const [y,m,d]=first.value.split('-').map(Number),start=new Date(y,m-1,d);
+  const offsets=plan.value==='2'?[0,6]:[0,2,6];
+  const today=new Date();today.setHours(0,0,0,0);
+  offsets.forEach((months,i)=>{
+    const date=i?weekday(addMonths(start,months)):start;
+    if(i)events.push({date:addDays(date,-14),title:'לקבוע תור למנה '+(i+1)+' של חיסון HPV',text:'לקבוע תור, ולבדוק אם צריך מרשם.'});
+    events.push({date,title:'חיסון HPV, מנה '+(i+1)+' מתוך '+offsets.length,text:'להביא פנקס חיסונים אם יש.'});
+  });
+  events.push({date:addDays(events[events.length-1].date,7),title:'חיסון HPV: לוודא שכל המנות רשומות',text:'לבדוק באזור האישי או בקופה.'});
+  events=events.filter(e=>e.date>=today);
+  events.forEach(e=>{
+    const li=document.createElement('li'),b=document.createElement('b'),a=document.createElement('a');
+    b.textContent=e.date.toLocaleDateString('he-IL');
+    a.textContent='הוספה ל-Google Calendar';a.target='_blank';a.rel='noopener';
+    a.href='https://calendar.google.com/calendar/render?'+new URLSearchParams({action:'TEMPLATE',text:e.title,details:e.text,dates:stamp(e.date)+'/'+stamp(addDays(e.date,1))});
+    li.append(b,e.title,document.createElement('br'),a);list.append(li);
+  });
+  ics.hidden=!events.length;
+}
+first.addEventListener('input',draw);plan.addEventListener('change',draw);
+picks.forEach(b=>b.addEventListener('click',()=>{if(b.dataset.pick!=='teen'){plan.value='3';draw();}}));
+ics.addEventListener('click',()=>{
+  const now=new Date().toISOString().replace(/[-:]|\.\d{3}/g,'');
+  const rows=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//hpv-guide//HE'];
+  events.forEach((e,i)=>rows.push('BEGIN:VEVENT','UID:hpv-'+stamp(e.date)+'-'+i+'@hpv-guide','DTSTAMP:'+now,'DTSTART;VALUE=DATE:'+stamp(e.date),'DTEND;VALUE=DATE:'+stamp(addDays(e.date,1)),'SUMMARY:'+e.title.replace(/,/g,'\,'),'DESCRIPTION:'+e.text.replace(/,/g,'\,'),'BEGIN:VALARM','ACTION:DISPLAY','DESCRIPTION:HPV','TRIGGER:PT9H','END:VALARM','END:VEVENT'));
+  rows.push('END:VCALENDAR');
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([rows.join('\r\n')+'\r\n'],{type:'text/calendar;charset=utf-8'}));
+  a.download='hpv-reminders.ics';document.body.append(a);a.click();a.remove();
+});
+</script>
 </body>
 </html>
