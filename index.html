@@ -72,6 +72,7 @@ header h1,header p{position:relative;z-index:1}header p{color:#fff}
 header a:focus-visible,.men a:focus-visible{outline-color:#fff}
 .jump{display:inline-block;margin-top:1rem;background:var(--orange);color:var(--ink);border-radius:99px;padding:.6rem 1.2rem;text-decoration:none;position:relative;z-index:1}
 main>section:first-child{margin-top:2rem}
+.bar{margin:.8rem 0}.bar b{float:inline-end}.bar i{display:block;clear:both;height:.9rem;border-radius:99px;background:var(--line);min-width:1rem}.bar.il i{background:var(--peri)}#coverage .small{font-size:.85rem;color:var(--soft)}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -120,6 +121,13 @@ main>section:first-child{margin-top:2rem}
 <p class="note"><b>מודעות, בדיקות וחיסון יחד</b> מונעים תחלואה. לכן חשוב להמשיך להתחסן ולהיבדק, כדי שהתחלואה תישאר נמוכה. בארה״ב, אצל נשים בגיל 20–31, הייתה <a href="https://pressroom.cancer.org/declines-in-cervical-cancer-hpv-vaccine" target="_blank" rel="noopener">ירידה של 27%</a> בתקופת החיסון.</p>
 </section>
 
+<section id="coverage"><h2>ואיפה ישראל?</h2>
+<p>אחוז הבנות שהתחסנו נגד HPV עד גיל 15:</p>
+<div class="bar il"><span>ישראל (2024)</span><b>55%</b><i style="width:55%"></i></div><div class="bar"><span>ממוצע האיחוד האירופי (2023)</span><b>64%</b><i style="width:64%"></i></div><div class="bar"><span>יעד ארגון הבריאות העולמי</span><b>90%</b><i style="width:90%"></i></div>
+<p>איסלנד, פורטוגל ונורבגיה כבר הגיעו ל־90%. ישראל עוד רחוקה משם.</p>
+<p class="small">מקורות: <a href="https://www.ynet.co.il/health/article/rkdamjaxzx" target="_blank" rel="noopener">נתוני ארגון הבריאות העולמי לישראל (ynet)</a>, <a href="https://www.oecd.org/en/publications/health-at-a-glance-europe-2024_b3704e14-en/full-report/component-44.html" target="_blank" rel="noopener">OECD</a>, <a href="https://www.ecdc.europa.eu/en/news-events/every-generation-vaccines-work-three-countries-reach-90-hpv-vaccination-target-europe" target="_blank" rel="noopener">ECDC</a>. השנים וההגדרות שונות מעט, ולכן ההשוואה היא בקירוב.</p>
+</section>
+
 <section id="age"><div class="picker"><h2>בת/בן כמה את/ה?</h2><div class="ages"><button type="button" data-pick="school" aria-pressed="false" aria-controls="a-school">כיתות ז׳–ח׳</button><button type="button" data-pick="teen" aria-pressed="false" aria-controls="a-teen">עד 17</button><button type="button" data-pick="young" aria-pressed="false" aria-controls="a-young">18–26</button><button type="button" data-pick="army" aria-pressed="false" aria-controls="a-army">חיילים/ות</button><button type="button" data-pick="adult" aria-pressed="false" aria-controls="a-adult">27–45</button></div></div>
 <div aria-live="polite"><article class="answer" id="a-school" data-age="school" hidden><div class="price">חינם<small>בבית הספר, בנים ובנות</small></div><div class="body"><h3>2 מנות</h3><ul class="doses"><li><b>1</b>ביום שמתחילים</li><li><b>2</b>אחרי 6 חודשים</li></ul><p class="where">בכיתות ז׳–ח׳ החיסון ניתן בבית הספר. פספסתם? שאלו את אחות בית הספר.</p></div></article><article class="answer" id="a-teen" data-age="teen" hidden><div class="price">חינם<small>עד יום ההולדת ה־18</small></div><div class="body"><h3>מתחילים לפני גיל 15: 2 מנות</h3><ul class="doses"><li><b>1</b>ביום שמתחילים</li><li><b>2</b>אחרי 6 חודשים</li></ul><h3>מתחילים מכיתה ט׳ או מגיל 15: 3 מנות</h3><ul class="doses"><li><b>1</b>ביום שמתחילים</li><li><b>2</b>אחרי 1–2 חודשים</li><li><b>3</b>6 חודשים אחרי הראשונה</li></ul><p class="where">קובעים תור בלשכת הבריאות: <a href="tel:*5400">5400*</a></p><p><a href="#calendar">להוסיף את המנות ליומן</a></p></div></article><article class="answer" id="a-young" data-age="young" hidden><div class="price">חינם<small>עד יום ההולדת ה־27 (מאז ספטמבר 2025)</small></div><div class="body"><h3>מי שעוד לא התחסנו: 3 מנות</h3><ul class="doses"><li><b>1</b>ביום שמתחילים</li><li><b>2</b>אחרי 1–2 חודשים</li><li><b>3</b>6 חודשים אחרי הראשונה</li></ul><p>קיבלתם כבר מנה בעבר? אמרו לאחות, ייתכן שצריך פחות.</p><p class="where">בקופת החולים (<a href="#kupot">טלפונים</a>) או בלשכת הבריאות. בחלק מהמקומות יבקשו מרשם, שאלו כשקובעים תור.</p><p><a href="#calendar">להוסיף את המנות ליומן</a></p></div></article><article class="answer" id="a-army" data-age="army" hidden><div class="price">חינם<small>בשירות סדיר או קבע, עד יום ההולדת ה־27</small></div><div class="body"><h3>מי שעוד לא התחסנו: 3 מנות</h3><ul class="doses"><li><b>1</b>ביום שמתחילים</li><li><b>2</b>אחרי 1–2 חודשים</li><li><b>3</b>6 חודשים אחרי הראשונה</li></ul><p class="where">מקבלים או משלימים את הסדרה במסגרת צה״ל. פנו למרפאה ושאלו איפה מחסנים. השתחררתם באמצע? ממשיכים בקופה.</p><p><a href="#calendar">להוסיף את המנות ליומן</a></p></div></article><article class="answer" id="a-adult" data-age="adult" hidden><div class="price">בתשלום<small>גיל 27 עד 45, עם מרשם</small></div><div class="body"><p>החיסון פחות יעיל בגיל הזה, כי רבים כבר נחשפו לנגיף. דברו עם רופא/ה כדי להחליט אם כדאי לכם.</p><p class="where">מקבלים מרשם ומתחסנים דרך קופת החולים. המחיר תלוי בקופה ובביטוח המשלים.</p></div></article></div>
 <noscript><style>.answer[hidden]{display:block}</style></noscript>
@@ -131,8 +139,8 @@ main>section:first-child{margin-top:2rem}
 <label class="field">תאריך המנה הראשונה (שקיבלתם או שתכננתם)<input type="date" id="first"></label>
 <label class="field">כמה מנות?<select id="plan"><option value="3">3 מנות (התחלה מגיל 15 או מכיתה ט׳)</option><option value="2">2 מנות (התחלה לפני גיל 15)</option></select></label>
 <ol id="events" aria-live="polite"></ol>
-<button type="button" class="copy" id="ics" data-ics hidden>הורדת כל התזכורות ליומן</button>
-<p class="small">ההורדה לא עובדת מתוך אינסטגרם? פתחו את העמוד בדפדפן, או השתמשו בקישורי Google Calendar.</p>
+<button type="button" class="copy" id="ics" data-ics hidden>הוספה ליומן Apple / Outlook (כל התזכורות)</button>
+<p class="small">באייפון: פתחו את העמוד ב־Safari (לא מתוך אינסטגרם), לחצו על הכפתור, פתחו את הקובץ שירד ואשרו את ההוספה ליומן. ב־Google Calendar משתמשים בקישור שליד כל תאריך.</p>
 <p class="note">איחרתם? בדרך כלל לא מתחילים מחדש. פנו לאחות ותאמו את המנה הבאה.</p>
 </section>
 
